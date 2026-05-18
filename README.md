@@ -1,0 +1,1 @@
+# wpu-email-assets
